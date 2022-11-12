@@ -1,4 +1,4 @@
-                                       # ** PROYECTO FUTURES **
+                                       ## PROYECTO FUTURES ## 
 
 El Proyecto Futures se trata una Web de Directorio donde localizaremos organizadamente todos los Proyectos de los Alumnos del ISPC
 
