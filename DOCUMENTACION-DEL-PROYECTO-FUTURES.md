@@ -1,10 +1,10 @@
-                                       # PROYECTO FUTURES # 
-
-El Proyecto Futures se trata una Web de Directorio donde localizaremos organizadamente todos los Proyectos de los Alumnos del ISPC
+                                       
+ ## PROYECTO FUTURES 
+### El Proyecto Futures se una Web de Directorio donde localizaremos organizadamente todos los Proyectos de los Alumnos del ISPC.
 
 ![image](https://user-images.githubusercontent.com/106460135/201461283-02ad3817-a243-45ec-ac8f-46c227aeb44a.png)
 
-El desarrollo del Proyecto se realizó por SPRINT
+### El desarrollo del Proyecto se realizó por SPRINT
 ##  SPRINT 0
 Tareas:
 Registrar la Especificación de Requerimientos mediante la [documentación IEEE830](https://docs.google.com/document/d/1iEXh7x6SQDkE3eHRmyorb-XhyrTbhQ1DIRcx3zFQnuM/edit?usp=sharing) (subirlo en una carpeta de GitHub en la rama main).
